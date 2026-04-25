@@ -1,0 +1,2 @@
+cd /home/dennis/ADS1015
+sudo nohup python Server.py 2> err.log & 

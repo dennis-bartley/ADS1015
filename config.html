@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="eng-US">
+ <head>
+  <title>Configuration for PlanxtyPI</title>
+ <body>
+   <form name="login" action="login" method="post">
+     <label for="CompassComp">Compass Offset</label>
+     <input name="CompassComp" type="text" value="%CompassComp">
+     <br><br>
+
+     <label for="SpeedoFactor">Speedo multiplier</label>
+     <input name="SpeedoFactor" type="text" value="%SpeedoFactor">
+     <br><br>
+
+     <label for "configUpdate">Update frequency for configuration</label>
+     <input name="UpdateFreq" type="text" value="%UpdateFreq">
+     <br><br>
+
+     <label for "loggerFrequency">Update frequency for data logger</label>
+     <input name="LoggerFreq" type="text" value="%LoggerFreq">
+     <br><br>
+
+     <table>
+      <tr>
+       <td>
+         <label for "display1">Display #1:</label>
+         <select>
+          <option value=""></option>
+          <option value="boatSpeed">Boat Speed</option>
+          <option value="boatHeading">Boat Heading</option>
+          <option value="distanceToMark">Distance To Mark</option>
+          <option value="bearingToMark">Bearing To Mark</option>
+         </select>
+        </td>
+
+        <td>
+         <label for "display2">Display #2:</label>
+         <select>
+          <option value=""></option>
+          <option value="boatSpeed">Boat Speed</option>
+          <option value="boatHeading">Boat Heading</option>
+          <option value="distanceToMark">Distance To Mark</option>
+          <option value="bearingToMark">Bearing To Mark</option>
+         </select>
+        </td>
+       </tr>
+
+       <tr>
+        <td>
+          <label for "display3">Display #3:</label>
+          <select>
+          <option value=""></option>
+          <option value="boatSpeed">Boat Speed</option>
+          <option value="boatHeading">Boat Heading</option>
+          <option value="distanceToMark">Distance To Mark</option>
+          <option value="bearingToMark">Bearing To Mark</option>
+          </select>
+        </td>
+
+        <td>
+          <label for "display4">Display #4:</label>
+          <select>
+          <option value=""></option>
+          <option value="boatSpeed">Boat Speed</option>
+          <option value="boatHeading">Boat Heading</option>
+          <option value="distanceToMark">Distance To Mark</option>
+          <option value="bearingToMark">Bearing To Mark</option>
+          </select>
+        </td>
+       </tr>
+
+      <tr>
+        <td>
+          <label for "display5">Display #5:</label>
+          <select>
+          <option value=""></option>
+          <option value="boatSpeed">Boat Speed</option>
+          <option value="boatHeading">Boat Heading</option>
+          <option value="distanceToMark">Distance To Mark</option>
+          <option value="bearingToMark">Bearing To Mark</option>
+          </select>
+        </td>
+
+        <td>
+          <label for "display6">Display #6:</label>
+          <select>
+          <option value=""></option>
+          <option value="boatSpeed">Boat Speed</option>
+          <option value="boatHeading">Boat Heading</option>
+          <option value="distanceToMark">Distance To Mark</option>
+          <option value="bearingToMark">Bearing To Mark</option>
+          </select>
+        </td>
+       </tr>
+
+     </table>
+
+     
+     <br><br>
+     <label for="submit">&nbsp;<label>
+     <input type="submit" id="ConfigUpdate" value="ConfigUpdate" name="form">
+
+   </form>
+ </body>
+</html>

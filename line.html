@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="eng-US">
+ <head>
+  <title>Set Starting Line</title>
+ </head>
+ <body>
+   Set the ends of the starting line
+   <br><br>
+   <form name="startingLine" action="/setLine" method="post">
+    <table>
+     <tr>
+      <th></th>
+      <th></th>
+      <th> Lat/long </th>
+      <th> bearing </th>
+      <th> distance </th>
+      <th> time </th>
+     <tr>
+     <tr>
+      <td>PIN:</td>
+      <td>     
+        <!--label form="submit">&nbsp;<label --->
+        <input type="submit" id="Pin" value="pinPing" name="formName">
+      </td>
+      <td>&nbsp; %pinLatLong</td>
+      <td><center>%pinBearing</center></td>
+      <td>&nbsp; %pinDistance</td>
+      <td>&nbsp; %pinTime</td>
+     </tr>
+     <tr></tr>
+     <tr>
+      <td>BOAT:</td>
+      <td>
+        <!--- label form="submit">&nbsp;<label --->
+        <input type="submit" id="Boat" value="boatPing" name="formName">
+      </td>
+      <td>&nbsp; %boatLatLong</td>
+      <td><center>%boatBearing</center></td>
+      <td>&nbsp; %boatDistance</td>
+      <td>&nbsp; %boatTime</td>
+    </tr>
+   </table>
+
+     <br><br>
+     Bearing from Pin to Boat: %bearing
+     <br><br>
+     Perpendicular to Line: %perpendicular
+     <br><br>
+     Length of Line: %length
+     <br><br>
+     TimeToRunLine at 5 kts: %timeToRunLine seconds
+     <br><br>
+    <td>&nbsp; %diff Line bias: %bias</td>
+     
+   </form>
+ </body>
+</html>

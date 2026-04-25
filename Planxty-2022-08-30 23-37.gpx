@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="Wikiloc - http://www.wikiloc.com" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<wpt lat="41.85291333333333" lon="-87.556805">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>SA7</name>
+</wpt>
+<wpt lat="41.9055" lon="-87.53966666666666">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>SA3</name>
+</wpt>
+<wpt lat="41.871" lon="-87.55683333333333">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>R1</name>
+</wpt>
+<wpt lat="41.86566666666667" lon="-87.5395">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>R2</name>
+</wpt>
+<wpt lat="41.852833333333336" lon="-87.5325">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>R3</name>
+</wpt>
+<wpt lat="41.84" lon="-87.5395">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>R4</name>
+</wpt>
+<wpt lat="41.834666666666664" lon="-87.55683333333333">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>R5</name>
+</wpt>
+<wpt lat="41.840133333333334" lon="-87.57408333333333">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>R6</name>
+</wpt>
+<wpt lat="41.85283666666667" lon="-87.58034666666667">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>R7</name>
+</wpt>
+<wpt lat="41.86566666666667" lon="-87.574">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>R8</name>
+</wpt>
+<wpt lat="41.76" lon="-87.46716666666667">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>R</name>
+</wpt>
+<wpt lat="41.7695" lon="-87.39083333333333">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>D</name>
+</wpt>
+<wpt lat="41.80683333333333" lon="-87.53466666666667">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>C</name>
+</wpt>
+<wpt lat="41.85176333333333" lon="-87.608785">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>Burnham</name>
+</wpt>
+<wpt lat="41.86196666666667" lon="-87.61061166666667">
+  <ele>148.1</ele>
+  <time>2022-08-30T23:37:30</time>
+  <name>EI14</name>
+</wpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>148.0</ele>
+       <time>2022-08-30T23:37:33</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>148.0</ele>
+       <time>2022-08-30T23:37:38</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>148.0</ele>
+       <time>2022-08-30T23:37:43</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>148.1</ele>
+       <time>2022-08-30T23:37:48</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>148.2</ele>
+       <time>2022-08-30T23:37:53</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>148.3</ele>
+       <time>2022-08-30T23:37:58</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>148.4</ele>
+       <time>2022-08-30T23:38:03</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>148.5</ele>
+       <time>2022-08-30T23:38:08</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>149.9</ele>
+       <time>2022-08-30T23:38:13</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.3</ele>
+       <time>2022-08-30T23:38:18</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.2</ele>
+       <time>2022-08-30T23:38:23</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.3</ele>
+       <time>2022-08-30T23:38:28</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.2</ele>
+       <time>2022-08-30T23:38:33</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.2</ele>
+       <time>2022-08-30T23:38:38</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.4</ele>
+       <time>2022-08-30T23:38:43</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.4</ele>
+       <time>2022-08-30T23:38:48</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.4</ele>
+       <time>2022-08-30T23:38:53</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.3</ele>
+       <time>2022-08-30T23:38:58</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.4</ele>
+       <time>2022-08-30T23:39:03</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.7</ele>
+       <time>2022-08-30T23:39:08</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.8</ele>
+       <time>2022-08-30T23:39:13</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.9</ele>
+       <time>2022-08-30T23:39:18</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>151.1</ele>
+       <time>2022-08-30T23:39:23</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>151.3</ele>
+       <time>2022-08-30T23:39:28</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.8</ele>
+       <time>2022-08-30T23:39:33</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.7</ele>
+       <time>2022-08-30T23:39:38</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.8</ele>
+       <time>2022-08-30T23:39:43</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.7</ele>
+       <time>2022-08-30T23:39:48</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.6</ele>
+       <time>2022-08-30T23:39:53</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>150.7</ele>
+       <time>2022-08-30T23:39:58</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>151.0</ele>
+       <time>2022-08-30T23:40:03</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+     <trkpt lat=" 42.000000" lon="-87.000000">
+       <ele>151.2</ele>
+       <time>2022-08-30T23:40:08</time>
+       <course>242.0</course>
+       <speed>9.99</speed>
+     </trkpt>
+   </trkseg>
+  </trk>
+</gpx>

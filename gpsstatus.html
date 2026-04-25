@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="eng-US">
+ <head>
+  <title>GPS Status for PlanxtyPI</title>
+ <body>
+   Display GPS status
+   <br><br>
+
+   <table>
+    <tr>
+     <th><center>Latitude</center></th>
+     <th><center>Longitude</center></th>
+     <th><center>Speed</center></th>
+     <th><center>Heading</center></th>
+    </tr>
+    <tr>
+     <td><center>%latitude</center></td>
+     <td><center>%longitude</center></td>
+     <td><center>%gpsspeed</center></td>
+     <td><center>%gpsheading</center></td>
+    </tr>
+    <tr>
+     <th><center>Distance To Mark</center></th>
+     <th><center>Bearing To Mark</center><th>
+    </tr>
+    <tr>
+     <td><center>%distanceToMark</center></td>
+     <td><center>%bearingToMark</center></td>
+    </tr>
+   </table>
+
+   <br><br>
+   
+   Active Route: %aroute
+   <br><br>
+   %bearingDistance
+     
+   <form name="activateRoute" action="." method="post">
+     
+      %activate  
+      
+     <label for="submit">&nbsp;</label>
+     <input type="submit" id="activateRoute" value="ActivateRoute" name="formName">
+      <br><br>
+      %routes
+
+
+     <br><br>
+
+    </form>
+
+
+ </body>
+</html>

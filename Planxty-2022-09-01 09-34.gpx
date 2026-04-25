@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="Wikiloc - http://www.wikiloc.com" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<wpt lat="41.85291333333333" lon="-87.556805">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>SA7</name>
+</wpt>
+<wpt lat="41.9055" lon="-87.53966666666666">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>SA3</name>
+</wpt>
+<wpt lat="41.871" lon="-87.55683333333333">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>R1</name>
+</wpt>
+<wpt lat="41.86566666666667" lon="-87.5395">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>R2</name>
+</wpt>
+<wpt lat="41.852833333333336" lon="-87.5325">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>R3</name>
+</wpt>
+<wpt lat="41.84" lon="-87.5395">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>R4</name>
+</wpt>
+<wpt lat="41.834666666666664" lon="-87.55683333333333">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>R5</name>
+</wpt>
+<wpt lat="41.840133333333334" lon="-87.57408333333333">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>R6</name>
+</wpt>
+<wpt lat="41.85283666666667" lon="-87.58034666666667">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>R7</name>
+</wpt>
+<wpt lat="41.86566666666667" lon="-87.574">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>R8</name>
+</wpt>
+<wpt lat="41.76" lon="-87.46716666666667">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>R</name>
+</wpt>
+<wpt lat="41.7695" lon="-87.39083333333333">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>D</name>
+</wpt>
+<wpt lat="41.80683333333333" lon="-87.53466666666667">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>C</name>
+</wpt>
+<wpt lat="41.85176333333333" lon="-87.608785">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>Burnham</name>
+</wpt>
+<wpt lat="41.86196666666667" lon="-87.61061166666667">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>EI14</name>
+</wpt>
+<wpt lat="41.86732333333333" lon="-87.78631333333334">
+  <ele>195.9</ele>
+  <time>2022-09-01T09:34:05</time>
+  <name>1144</name>
+</wpt>
+<trk>
+   <name>Example GPX Document</name>
+   <trkseg>
+     <trkpt lat=" 41.867343" lon="-87.786310">
+       <ele>195.9</ele>
+       <time>2022-09-01T09:34:06</time>
+       <course>237.0</course>
+       <speed>0.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.867343" lon="-87.786310">
+       <ele>195.7</ele>
+       <time>2022-09-01T09:34:11</time>
+       <course>237.0</course>
+       <speed>0.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.867343" lon="-87.786310">
+       <ele>195.5</ele>
+       <time>2022-09-01T09:34:16</time>
+       <course>237.0</course>
+       <speed>0.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.867343" lon="-87.786310">
+       <ele>195.5</ele>
+       <time>2022-09-01T09:34:21</time>
+       <course>237.0</course>
+       <speed>0.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.867343" lon="-87.786310">
+       <ele>195.5</ele>
+       <time>2022-09-01T09:34:26</time>
+       <course>237.0</course>
+       <speed>0.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.867343" lon="-87.786310">
+       <ele>195.6</ele>
+       <time>2022-09-01T09:34:31</time>
+       <course>237.0</course>
+       <speed>0.53</speed>
+     </trkpt>
+   </trkseg>
+  </trk>
+</gpx>

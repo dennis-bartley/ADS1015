@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="eng-US">
+ <head>
+  <title>Configuration for PlanxtyPI</title>
+ <body>
+   Define or update a waypoint using lat/long
+   <br><br>
+   <form name="defineWaypoint" action="." method="post">
+     <label for="name">Name</label>
+     <input name="name" type="text">
+     <br><br>
+
+     <label for="latitude">Latitude</label>
+     <input name="latitude" type="text">
+     <br><br>
+
+     <label for="Long">Longitude</label>
+     <input name="Long" type="text">
+     <br><br>
+
+     <br><br>
+    OR by bearing/distance from a current waypoint.
+     <br><br>
+
+     <label for "bearing">Bearing from waypoint</label>
+     <input name="bearing" type="text">
+     <br><br>
+
+     <label for "distance">Distance from waypoint:</label>
+     <input name="distance" type="text">
+     <br><br>
+
+     <label for="waypoint">Waypoint name</label>
+     <input name="waypoint" type="text">
+     &nbsp;&nbsp; Use "Current" for the current position
+
+     
+     <br><br>
+     <label for="submit">&nbsp;<label>
+     <input type="submit" id="WaypointUpdate" value="WaypointUpdate" name="form">
+     
+   </form>
+ </body>
+</html>

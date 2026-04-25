@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="eng-US">
+ <head>
+  <title>Course geometry</title>
+ <body>
+   Given a route and true wind, display the geometry of the course
+   <br><br>
+   <form name="displayCourse" action="." method="post">
+     <label for="courseName">Course Name</label>
+     <input name="courseID" type="text" value='%id' size='5'>
+
+     <label for="Wind">True Wind</label>
+     <input name="wind" type="text", value='%trueWind' size = '5'>
+
+     <label for="submit">&nbsp;<label>
+     <input type="submit" id="displayCourse" value="DisplayCourse" name="formName">
+   </form>
+   
+   <br><br>
+   %label
+   
+   <br><br>
+   <table>
+    <tr>
+     <th align='center'>From</th>
+     <th align='center'>To</th>
+     <th align='right'>Distance</th>
+     <th align='right'>Bearing</th>
+     <th align='right'>Wind Angle</th>
+     <th align='left'>...</th>
+    </tr>
+    %course
+   </table>
+   <br>
+   Total Distance: %totalDistance nm
+ </body>
+</html>

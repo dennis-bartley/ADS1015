@@ -1,0 +1,1750 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gpx creator="Wikiloc - http://www.wikiloc.com" version="1.1" xmlns="http://www.topografix.com/GPX/1/1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+<wpt lat="41.85291333333333" lon="-87.556805">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>SA7</name>
+</wpt>
+<wpt lat="41.9055" lon="-87.53966666666666">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>SA3</name>
+</wpt>
+<wpt lat="41.871" lon="-87.55683333333333">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>R1</name>
+</wpt>
+<wpt lat="41.86566666666667" lon="-87.5395">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>R2</name>
+</wpt>
+<wpt lat="41.852833333333336" lon="-87.5325">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>R3</name>
+</wpt>
+<wpt lat="41.84" lon="-87.5395">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>R4</name>
+</wpt>
+<wpt lat="41.834666666666664" lon="-87.55683333333333">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>R5</name>
+</wpt>
+<wpt lat="41.840133333333334" lon="-87.57408333333333">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>R6</name>
+</wpt>
+<wpt lat="41.85283666666667" lon="-87.58034666666667">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>R7</name>
+</wpt>
+<wpt lat="41.86566666666667" lon="-87.574">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>R8</name>
+</wpt>
+<wpt lat="41.76" lon="-87.46716666666667">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>R</name>
+</wpt>
+<wpt lat="41.7695" lon="-87.39083333333333">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>D</name>
+</wpt>
+<wpt lat="41.80683333333333" lon="-87.53466666666667">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>C</name>
+</wpt>
+<wpt lat="41.85176333333333" lon="-87.608785">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>Burnham</name>
+</wpt>
+<wpt lat="41.86196666666667" lon="-87.61061166666667">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>EI14</name>
+</wpt>
+<wpt lat="41.86732333333333" lon="-87.78631333333334">
+  <ele>177.5</ele>
+  <time>2022-09-17T10:09:24</time>
+  <name>1144</name>
+</wpt>
+<trk>
+   <name>Example GPX Document</name>
+   <trkseg>
+     <trkpt lat=" 41.853967" lon="-87.588623">
+       <ele>177.9</ele>
+       <time>2022-09-17T10:09:28</time>
+       <course>72.9</course>
+       <speed>5.62</speed>
+     </trkpt>
+     <trkpt lat=" 41.853982" lon="-87.588457">
+       <ele>178.3</ele>
+       <time>2022-09-17T10:09:33</time>
+       <course>71.5</course>
+       <speed>5.1</speed>
+     </trkpt>
+     <trkpt lat=" 41.854002" lon="-87.588287">
+       <ele>178.3</ele>
+       <time>2022-09-17T10:09:38</time>
+       <course>72.8</course>
+       <speed>5.55</speed>
+     </trkpt>
+     <trkpt lat=" 41.854025" lon="-87.588120">
+       <ele>178.7</ele>
+       <time>2022-09-17T10:09:43</time>
+       <course>75.0</course>
+       <speed>5.37</speed>
+     </trkpt>
+     <trkpt lat=" 41.854042" lon="-87.587953">
+       <ele>178.0</ele>
+       <time>2022-09-17T10:09:48</time>
+       <course>79.3</course>
+       <speed>5.13</speed>
+     </trkpt>
+     <trkpt lat=" 41.854053" lon="-87.587788">
+       <ele>178.0</ele>
+       <time>2022-09-17T10:09:53</time>
+       <course>76.2</course>
+       <speed>5.71</speed>
+     </trkpt>
+     <trkpt lat=" 41.854068" lon="-87.587622">
+       <ele>178.2</ele>
+       <time>2022-09-17T10:09:58</time>
+       <course>73.9</course>
+       <speed>5.26</speed>
+     </trkpt>
+     <trkpt lat=" 41.854087" lon="-87.587487">
+       <ele>178.2</ele>
+       <time>2022-09-17T10:10:03</time>
+       <course>76.5</course>
+       <speed>5.52</speed>
+     </trkpt>
+     <trkpt lat=" 41.854107" lon="-87.587292">
+       <ele>178.0</ele>
+       <time>2022-09-17T10:10:08</time>
+       <course>78.5</course>
+       <speed>5.3</speed>
+     </trkpt>
+     <trkpt lat=" 41.854120" lon="-87.587127">
+       <ele>177.9</ele>
+       <time>2022-09-17T10:10:13</time>
+       <course>83.2</course>
+       <speed>5.66</speed>
+     </trkpt>
+     <trkpt lat=" 41.854128" lon="-87.586993">
+       <ele>177.6</ele>
+       <time>2022-09-17T10:10:18</time>
+       <course>87.3</course>
+       <speed>5.85</speed>
+     </trkpt>
+     <trkpt lat=" 41.854130" lon="-87.586793">
+       <ele>177.0</ele>
+       <time>2022-09-17T10:10:23</time>
+       <course>85.4</course>
+       <speed>5.57</speed>
+     </trkpt>
+     <trkpt lat=" 41.854140" lon="-87.586618">
+       <ele>177.1</ele>
+       <time>2022-09-17T10:10:28</time>
+       <course>87.1</course>
+       <speed>5.36</speed>
+     </trkpt>
+     <trkpt lat=" 41.854142" lon="-87.586447">
+       <ele>176.6</ele>
+       <time>2022-09-17T10:10:33</time>
+       <course>88.2</course>
+       <speed>5.73</speed>
+     </trkpt>
+     <trkpt lat=" 41.854143" lon="-87.586273">
+       <ele>176.1</ele>
+       <time>2022-09-17T10:10:38</time>
+       <course>89.1</course>
+       <speed>5.28</speed>
+     </trkpt>
+     <trkpt lat=" 41.854145" lon="-87.586110">
+       <ele>176.1</ele>
+       <time>2022-09-17T10:10:43</time>
+       <course>89.6</course>
+       <speed>5.5</speed>
+     </trkpt>
+     <trkpt lat=" 41.854147" lon="-87.585937">
+       <ele>176.9</ele>
+       <time>2022-09-17T10:10:48</time>
+       <course>87.5</course>
+       <speed>5.58</speed>
+     </trkpt>
+     <trkpt lat=" 41.854153" lon="-87.585762">
+       <ele>177.1</ele>
+       <time>2022-09-17T10:10:53</time>
+       <course>85.7</course>
+       <speed>5.55</speed>
+     </trkpt>
+     <trkpt lat=" 41.854168" lon="-87.585588">
+       <ele>177.3</ele>
+       <time>2022-09-17T10:10:58</time>
+       <course>89.8</course>
+       <speed>5.74</speed>
+     </trkpt>
+     <trkpt lat=" 41.854178" lon="-87.585417">
+       <ele>177.2</ele>
+       <time>2022-09-17T10:11:03</time>
+       <course>90.7</course>
+       <speed>5.83</speed>
+     </trkpt>
+     <trkpt lat=" 41.854187" lon="-87.585242">
+       <ele>176.5</ele>
+       <time>2022-09-17T10:11:08</time>
+       <course>91.9</course>
+       <speed>6.04</speed>
+     </trkpt>
+     <trkpt lat=" 41.854198" lon="-87.585055">
+       <ele>178.7</ele>
+       <time>2022-09-17T10:11:13</time>
+       <course>91.1</course>
+       <speed>5.97</speed>
+     </trkpt>
+     <trkpt lat=" 41.854207" lon="-87.584865">
+       <ele>180.6</ele>
+       <time>2022-09-17T10:11:18</time>
+       <course>92.2</course>
+       <speed>5.64</speed>
+     </trkpt>
+     <trkpt lat=" 41.854208" lon="-87.584682">
+       <ele>181.5</ele>
+       <time>2022-09-17T10:11:23</time>
+       <course>94.0</course>
+       <speed>5.49</speed>
+     </trkpt>
+     <trkpt lat=" 41.854212" lon="-87.584515">
+       <ele>182.3</ele>
+       <time>2022-09-17T10:11:28</time>
+       <course>95.7</course>
+       <speed>5.8</speed>
+     </trkpt>
+     <trkpt lat=" 41.854213" lon="-87.584378">
+       <ele>182.0</ele>
+       <time>2022-09-17T10:11:33</time>
+       <course>96.4</course>
+       <speed>6.08</speed>
+     </trkpt>
+     <trkpt lat=" 41.854220" lon="-87.584160">
+       <ele>181.3</ele>
+       <time>2022-09-17T10:11:38</time>
+       <course>95.7</course>
+       <speed>6.13</speed>
+     </trkpt>
+     <trkpt lat=" 41.854227" lon="-87.583980">
+       <ele>180.8</ele>
+       <time>2022-09-17T10:11:43</time>
+       <course>98.1</course>
+       <speed>5.93</speed>
+     </trkpt>
+     <trkpt lat=" 41.854235" lon="-87.583807">
+       <ele>180.8</ele>
+       <time>2022-09-17T10:11:48</time>
+       <course>97.1</course>
+       <speed>5.79</speed>
+     </trkpt>
+     <trkpt lat=" 41.854247" lon="-87.583630">
+       <ele>182.2</ele>
+       <time>2022-09-17T10:11:53</time>
+       <course>98.8</course>
+       <speed>5.25</speed>
+     </trkpt>
+     <trkpt lat=" 41.854255" lon="-87.583455">
+       <ele>182.0</ele>
+       <time>2022-09-17T10:11:58</time>
+       <course>98.6</course>
+       <speed>5.79</speed>
+     </trkpt>
+     <trkpt lat=" 41.854262" lon="-87.583277">
+       <ele>181.4</ele>
+       <time>2022-09-17T10:12:03</time>
+       <course>99.4</course>
+       <speed>5.51</speed>
+     </trkpt>
+     <trkpt lat=" 41.854267" lon="-87.583102">
+       <ele>181.4</ele>
+       <time>2022-09-17T10:12:08</time>
+       <course>98.0</course>
+       <speed>6.16</speed>
+     </trkpt>
+     <trkpt lat=" 41.854278" lon="-87.582922">
+       <ele>180.8</ele>
+       <time>2022-09-17T10:12:13</time>
+       <course>101.5</course>
+       <speed>5.42</speed>
+     </trkpt>
+     <trkpt lat=" 41.854287" lon="-87.582740">
+       <ele>180.5</ele>
+       <time>2022-09-17T10:12:18</time>
+       <course>102.3</course>
+       <speed>6.16</speed>
+     </trkpt>
+     <trkpt lat=" 41.854285" lon="-87.582557">
+       <ele>181.2</ele>
+       <time>2022-09-17T10:12:23</time>
+       <course>101.4</course>
+       <speed>5.9</speed>
+     </trkpt>
+     <trkpt lat=" 41.854290" lon="-87.582375">
+       <ele>181.9</ele>
+       <time>2022-09-17T10:12:28</time>
+       <course>103.9</course>
+       <speed>6.19</speed>
+     </trkpt>
+     <trkpt lat=" 41.854297" lon="-87.582200">
+       <ele>181.2</ele>
+       <time>2022-09-17T10:12:33</time>
+       <course>102.7</course>
+       <speed>5.43</speed>
+     </trkpt>
+     <trkpt lat=" 41.854300" lon="-87.582030">
+       <ele>181.4</ele>
+       <time>2022-09-17T10:12:38</time>
+       <course>103.6</course>
+       <speed>5.58</speed>
+     </trkpt>
+     <trkpt lat=" 41.854310" lon="-87.581857">
+       <ele>180.9</ele>
+       <time>2022-09-17T10:12:43</time>
+       <course>104.5</course>
+       <speed>5.59</speed>
+     </trkpt>
+     <trkpt lat=" 41.854320" lon="-87.581712">
+       <ele>181.2</ele>
+       <time>2022-09-17T10:12:48</time>
+       <course>103.6</course>
+       <speed>5.55</speed>
+     </trkpt>
+     <trkpt lat=" 41.854332" lon="-87.581495">
+       <ele>181.4</ele>
+       <time>2022-09-17T10:12:53</time>
+       <course>104.7</course>
+       <speed>5.49</speed>
+     </trkpt>
+     <trkpt lat=" 41.854345" lon="-87.581322">
+       <ele>181.7</ele>
+       <time>2022-09-17T10:12:58</time>
+       <course>103.9</course>
+       <speed>5.82</speed>
+     </trkpt>
+     <trkpt lat=" 41.854357" lon="-87.581147">
+       <ele>181.6</ele>
+       <time>2022-09-17T10:13:03</time>
+       <course>107.5</course>
+       <speed>5.19</speed>
+     </trkpt>
+     <trkpt lat=" 41.854368" lon="-87.580975">
+       <ele>181.5</ele>
+       <time>2022-09-17T10:13:08</time>
+       <course>106.9</course>
+       <speed>5.67</speed>
+     </trkpt>
+     <trkpt lat=" 41.854380" lon="-87.580798">
+       <ele>181.5</ele>
+       <time>2022-09-17T10:13:13</time>
+       <course>107.1</course>
+       <speed>5.36</speed>
+     </trkpt>
+     <trkpt lat=" 41.854393" lon="-87.580618">
+       <ele>181.4</ele>
+       <time>2022-09-17T10:13:18</time>
+       <course>108.9</course>
+       <speed>5.62</speed>
+     </trkpt>
+     <trkpt lat=" 41.854410" lon="-87.580440">
+       <ele>181.6</ele>
+       <time>2022-09-17T10:13:23</time>
+       <course>108.9</course>
+       <speed>5.5</speed>
+     </trkpt>
+     <trkpt lat=" 41.854435" lon="-87.580258">
+       <ele>181.7</ele>
+       <time>2022-09-17T10:13:28</time>
+       <course>111.1</course>
+       <speed>5.73</speed>
+     </trkpt>
+     <trkpt lat=" 41.854472" lon="-87.580090">
+       <ele>181.6</ele>
+       <time>2022-09-17T10:13:33</time>
+       <course>110.5</course>
+       <speed>5.37</speed>
+     </trkpt>
+     <trkpt lat=" 41.854507" lon="-87.579925">
+       <ele>182.0</ele>
+       <time>2022-09-17T10:13:38</time>
+       <course>110.6</course>
+       <speed>5.67</speed>
+     </trkpt>
+     <trkpt lat=" 41.854542" lon="-87.579760">
+       <ele>182.2</ele>
+       <time>2022-09-17T10:13:43</time>
+       <course>112.7</course>
+       <speed>5.79</speed>
+     </trkpt>
+     <trkpt lat=" 41.854585" lon="-87.579600">
+       <ele>182.7</ele>
+       <time>2022-09-17T10:13:48</time>
+       <course>112.6</course>
+       <speed>5.86</speed>
+     </trkpt>
+     <trkpt lat=" 41.854627" lon="-87.579442">
+       <ele>183.0</ele>
+       <time>2022-09-17T10:13:53</time>
+       <course>112.7</course>
+       <speed>5.01</speed>
+     </trkpt>
+     <trkpt lat=" 41.854675" lon="-87.579292">
+       <ele>183.5</ele>
+       <time>2022-09-17T10:13:58</time>
+       <course>113.8</course>
+       <speed>5.32</speed>
+     </trkpt>
+     <trkpt lat=" 41.854712" lon="-87.579168">
+       <ele>183.8</ele>
+       <time>2022-09-17T10:14:03</time>
+       <course>115.7</course>
+       <speed>5.35</speed>
+     </trkpt>
+     <trkpt lat=" 41.854775" lon="-87.578990">
+       <ele>183.6</ele>
+       <time>2022-09-17T10:14:08</time>
+       <course>117.3</course>
+       <speed>4.92</speed>
+     </trkpt>
+     <trkpt lat=" 41.854840" lon="-87.578843">
+       <ele>183.2</ele>
+       <time>2022-09-17T10:14:13</time>
+       <course>117.6</course>
+       <speed>5.76</speed>
+     </trkpt>
+     <trkpt lat=" 41.854905" lon="-87.578697">
+       <ele>182.7</ele>
+       <time>2022-09-17T10:14:18</time>
+       <course>112.4</course>
+       <speed>5.09</speed>
+     </trkpt>
+     <trkpt lat=" 41.854947" lon="-87.578537">
+       <ele>182.6</ele>
+       <time>2022-09-17T10:14:23</time>
+       <course>106.2</course>
+       <speed>5.37</speed>
+     </trkpt>
+     <trkpt lat=" 41.854967" lon="-87.578368">
+       <ele>181.7</ele>
+       <time>2022-09-17T10:14:28</time>
+       <course>106.1</course>
+       <speed>5.58</speed>
+     </trkpt>
+     <trkpt lat=" 41.854980" lon="-87.578198">
+       <ele>181.8</ele>
+       <time>2022-09-17T10:14:33</time>
+       <course>107.6</course>
+       <speed>5.35</speed>
+     </trkpt>
+     <trkpt lat=" 41.854992" lon="-87.578030">
+       <ele>181.8</ele>
+       <time>2022-09-17T10:14:38</time>
+       <course>103.9</course>
+       <speed>5.51</speed>
+     </trkpt>
+     <trkpt lat=" 41.855002" lon="-87.577863">
+       <ele>181.6</ele>
+       <time>2022-09-17T10:14:43</time>
+       <course>103.0</course>
+       <speed>5.43</speed>
+     </trkpt>
+     <trkpt lat=" 41.855000" lon="-87.577705">
+       <ele>181.8</ele>
+       <time>2022-09-17T10:14:48</time>
+       <course>106.4</course>
+       <speed>5.55</speed>
+     </trkpt>
+     <trkpt lat=" 41.855002" lon="-87.577537">
+       <ele>181.4</ele>
+       <time>2022-09-17T10:14:53</time>
+       <course>103.8</course>
+       <speed>5.49</speed>
+     </trkpt>
+     <trkpt lat=" 41.855002" lon="-87.577357">
+       <ele>181.1</ele>
+       <time>2022-09-17T10:14:58</time>
+       <course>104.9</course>
+       <speed>5.62</speed>
+     </trkpt>
+     <trkpt lat=" 41.855003" lon="-87.577220">
+       <ele>180.9</ele>
+       <time>2022-09-17T10:15:03</time>
+       <course>103.6</course>
+       <speed>5.32</speed>
+     </trkpt>
+     <trkpt lat=" 41.854995" lon="-87.577017">
+       <ele>181.0</ele>
+       <time>2022-09-17T10:15:08</time>
+       <course>102.6</course>
+       <speed>5.36</speed>
+     </trkpt>
+     <trkpt lat=" 41.854995" lon="-87.576843">
+       <ele>181.2</ele>
+       <time>2022-09-17T10:15:13</time>
+       <course>103.8</course>
+       <speed>5.4</speed>
+     </trkpt>
+     <trkpt lat=" 41.854988" lon="-87.576667">
+       <ele>180.9</ele>
+       <time>2022-09-17T10:15:18</time>
+       <course>103.8</course>
+       <speed>5.72</speed>
+     </trkpt>
+     <trkpt lat=" 41.854982" lon="-87.576492">
+       <ele>181.1</ele>
+       <time>2022-09-17T10:15:23</time>
+       <course>101.8</course>
+       <speed>5.48</speed>
+     </trkpt>
+     <trkpt lat=" 41.854973" lon="-87.576317">
+       <ele>181.2</ele>
+       <time>2022-09-17T10:15:28</time>
+       <course>101.9</course>
+       <speed>5.59</speed>
+     </trkpt>
+     <trkpt lat=" 41.854967" lon="-87.576142">
+       <ele>181.8</ele>
+       <time>2022-09-17T10:15:33</time>
+       <course>101.0</course>
+       <speed>5.41</speed>
+     </trkpt>
+     <trkpt lat=" 41.854957" lon="-87.575972">
+       <ele>181.9</ele>
+       <time>2022-09-17T10:15:38</time>
+       <course>101.5</course>
+       <speed>5.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.854950" lon="-87.575807">
+       <ele>181.7</ele>
+       <time>2022-09-17T10:15:43</time>
+       <course>100.3</course>
+       <speed>5.63</speed>
+     </trkpt>
+     <trkpt lat=" 41.854950" lon="-87.575632">
+       <ele>181.5</ele>
+       <time>2022-09-17T10:15:48</time>
+       <course>100.6</course>
+       <speed>5.43</speed>
+     </trkpt>
+     <trkpt lat=" 41.854938" lon="-87.575460">
+       <ele>180.5</ele>
+       <time>2022-09-17T10:15:53</time>
+       <course>97.7</course>
+       <speed>5.71</speed>
+     </trkpt>
+     <trkpt lat=" 41.854915" lon="-87.575295">
+       <ele>181.1</ele>
+       <time>2022-09-17T10:15:58</time>
+       <course>99.2</course>
+       <speed>5.77</speed>
+     </trkpt>
+     <trkpt lat=" 41.854898" lon="-87.575158">
+       <ele>181.6</ele>
+       <time>2022-09-17T10:16:03</time>
+       <course>97.9</course>
+       <speed>5.59</speed>
+     </trkpt>
+     <trkpt lat=" 41.854880" lon="-87.574953">
+       <ele>182.3</ele>
+       <time>2022-09-17T10:16:08</time>
+       <course>96.6</course>
+       <speed>5.54</speed>
+     </trkpt>
+     <trkpt lat=" 41.854865" lon="-87.574778">
+       <ele>182.1</ele>
+       <time>2022-09-17T10:16:13</time>
+       <course>98.8</course>
+       <speed>5.85</speed>
+     </trkpt>
+     <trkpt lat=" 41.854847" lon="-87.574602">
+       <ele>182.5</ele>
+       <time>2022-09-17T10:16:18</time>
+       <course>91.4</course>
+       <speed>5.77</speed>
+     </trkpt>
+     <trkpt lat=" 41.854818" lon="-87.574428">
+       <ele>182.7</ele>
+       <time>2022-09-17T10:16:23</time>
+       <course>98.4</course>
+       <speed>6.04</speed>
+     </trkpt>
+     <trkpt lat=" 41.854795" lon="-87.574257">
+       <ele>183.1</ele>
+       <time>2022-09-17T10:16:28</time>
+       <course>99.5</course>
+       <speed>5.87</speed>
+     </trkpt>
+     <trkpt lat=" 41.854782" lon="-87.574067">
+       <ele>181.1</ele>
+       <time>2022-09-17T10:16:33</time>
+       <course>101.6</course>
+       <speed>5.96</speed>
+     </trkpt>
+     <trkpt lat=" 41.854772" lon="-87.573883">
+       <ele>181.3</ele>
+       <time>2022-09-17T10:16:38</time>
+       <course>98.7</course>
+       <speed>5.47</speed>
+     </trkpt>
+     <trkpt lat=" 41.854753" lon="-87.573703">
+       <ele>181.6</ele>
+       <time>2022-09-17T10:16:43</time>
+       <course>94.9</course>
+       <speed>5.51</speed>
+     </trkpt>
+     <trkpt lat=" 41.854732" lon="-87.573522">
+       <ele>182.4</ele>
+       <time>2022-09-17T10:16:48</time>
+       <course>99.3</course>
+       <speed>5.99</speed>
+     </trkpt>
+     <trkpt lat=" 41.854723" lon="-87.573353">
+       <ele>183.4</ele>
+       <time>2022-09-17T10:16:53</time>
+       <course>99.1</course>
+       <speed>5.67</speed>
+     </trkpt>
+     <trkpt lat=" 41.854703" lon="-87.573172">
+       <ele>183.8</ele>
+       <time>2022-09-17T10:16:58</time>
+       <course>100.2</course>
+       <speed>5.68</speed>
+     </trkpt>
+     <trkpt lat=" 41.854693" lon="-87.572998">
+       <ele>183.5</ele>
+       <time>2022-09-17T10:17:03</time>
+       <course>105.1</course>
+       <speed>5.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.854693" lon="-87.572822">
+       <ele>182.7</ele>
+       <time>2022-09-17T10:17:08</time>
+       <course>107.6</course>
+       <speed>5.76</speed>
+     </trkpt>
+     <trkpt lat=" 41.854698" lon="-87.572645">
+       <ele>182.3</ele>
+       <time>2022-09-17T10:17:13</time>
+       <course>109.1</course>
+       <speed>5.83</speed>
+     </trkpt>
+     <trkpt lat=" 41.854713" lon="-87.572467">
+       <ele>182.0</ele>
+       <time>2022-09-17T10:17:18</time>
+       <course>107.0</course>
+       <speed>5.62</speed>
+     </trkpt>
+     <trkpt lat=" 41.854720" lon="-87.572287">
+       <ele>181.2</ele>
+       <time>2022-09-17T10:17:23</time>
+       <course>108.8</course>
+       <speed>6.06</speed>
+     </trkpt>
+     <trkpt lat=" 41.854727" lon="-87.572110">
+       <ele>180.8</ele>
+       <time>2022-09-17T10:17:28</time>
+       <course>100.1</course>
+       <speed>5.69</speed>
+     </trkpt>
+     <trkpt lat=" 41.854720" lon="-87.571923">
+       <ele>180.1</ele>
+       <time>2022-09-17T10:17:33</time>
+       <course>99.9</course>
+       <speed>5.88</speed>
+     </trkpt>
+     <trkpt lat=" 41.854712" lon="-87.571740">
+       <ele>180.1</ele>
+       <time>2022-09-17T10:17:38</time>
+       <course>101.2</course>
+       <speed>5.7</speed>
+     </trkpt>
+     <trkpt lat=" 41.854710" lon="-87.571555">
+       <ele>180.1</ele>
+       <time>2022-09-17T10:17:43</time>
+       <course>102.6</course>
+       <speed>5.56</speed>
+     </trkpt>
+     <trkpt lat=" 41.854713" lon="-87.571370">
+       <ele>180.1</ele>
+       <time>2022-09-17T10:17:48</time>
+       <course>101.8</course>
+       <speed>6.01</speed>
+     </trkpt>
+     <trkpt lat=" 41.854715" lon="-87.571192">
+       <ele>180.2</ele>
+       <time>2022-09-17T10:17:53</time>
+       <course>100.1</course>
+       <speed>5.3</speed>
+     </trkpt>
+     <trkpt lat=" 41.854717" lon="-87.571017">
+       <ele>181.0</ele>
+       <time>2022-09-17T10:17:58</time>
+       <course>99.2</course>
+       <speed>5.49</speed>
+     </trkpt>
+     <trkpt lat=" 41.854713" lon="-87.570847">
+       <ele>181.6</ele>
+       <time>2022-09-17T10:18:03</time>
+       <course>98.7</course>
+       <speed>6.02</speed>
+     </trkpt>
+     <trkpt lat=" 41.854718" lon="-87.570667">
+       <ele>181.7</ele>
+       <time>2022-09-17T10:18:08</time>
+       <course>95.3</course>
+       <speed>5.57</speed>
+     </trkpt>
+     <trkpt lat=" 41.854712" lon="-87.570497">
+       <ele>181.8</ele>
+       <time>2022-09-17T10:18:13</time>
+       <course>333.3</course>
+       <speed>5.51</speed>
+     </trkpt>
+     <trkpt lat=" 41.854703" lon="-87.570335">
+       <ele>182.4</ele>
+       <time>2022-09-17T10:18:18</time>
+       <course>300.9</course>
+       <speed>5.29</speed>
+     </trkpt>
+     <trkpt lat=" 41.854688" lon="-87.570178">
+       <ele>182.3</ele>
+       <time>2022-09-17T10:18:23</time>
+       <course>306.1</course>
+       <speed>4.91</speed>
+     </trkpt>
+     <trkpt lat=" 41.854673" lon="-87.570028">
+       <ele>182.4</ele>
+       <time>2022-09-17T10:18:28</time>
+       <course>299.7</course>
+       <speed>4.65</speed>
+     </trkpt>
+     <trkpt lat=" 41.854667" lon="-87.569887">
+       <ele>183.1</ele>
+       <time>2022-09-17T10:18:34</time>
+       <course>306.0</course>
+       <speed>4.62</speed>
+     </trkpt>
+     <trkpt lat=" 41.854650" lon="-87.569748">
+       <ele>183.8</ele>
+       <time>2022-09-17T10:18:39</time>
+       <course>296.7</course>
+       <speed>4.66</speed>
+     </trkpt>
+     <trkpt lat=" 41.854648" lon="-87.569600">
+       <ele>183.5</ele>
+       <time>2022-09-17T10:18:44</time>
+       <course>285.5</course>
+       <speed>4.32</speed>
+     </trkpt>
+     <trkpt lat=" 41.854662" lon="-87.569460">
+       <ele>183.0</ele>
+       <time>2022-09-17T10:18:49</time>
+       <course>287.8</course>
+       <speed>4.32</speed>
+     </trkpt>
+     <trkpt lat=" 41.854677" lon="-87.569325">
+       <ele>182.3</ele>
+       <time>2022-09-17T10:18:54</time>
+       <course>286.6</course>
+       <speed>4.31</speed>
+     </trkpt>
+     <trkpt lat=" 41.854697" lon="-87.569195">
+       <ele>181.8</ele>
+       <time>2022-09-17T10:18:59</time>
+       <course>282.8</course>
+       <speed>4.3</speed>
+     </trkpt>
+     <trkpt lat=" 41.854727" lon="-87.569077">
+       <ele>182.2</ele>
+       <time>2022-09-17T10:19:04</time>
+       <course>290.1</course>
+       <speed>3.92</speed>
+     </trkpt>
+     <trkpt lat=" 41.854752" lon="-87.568972">
+       <ele>183.0</ele>
+       <time>2022-09-17T10:19:09</time>
+       <course>307.5</course>
+       <speed>3.63</speed>
+     </trkpt>
+     <trkpt lat=" 41.854773" lon="-87.568857">
+       <ele>182.4</ele>
+       <time>2022-09-17T10:19:14</time>
+       <course>317.4</course>
+       <speed>3.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.854780" lon="-87.568750">
+       <ele>182.2</ele>
+       <time>2022-09-17T10:19:19</time>
+       <course>324.0</course>
+       <speed>3.32</speed>
+     </trkpt>
+     <trkpt lat=" 41.854785" lon="-87.568643">
+       <ele>181.7</ele>
+       <time>2022-09-17T10:19:24</time>
+       <course>329.2</course>
+       <speed>3.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.854792" lon="-87.568533">
+       <ele>181.4</ele>
+       <time>2022-09-17T10:19:29</time>
+       <course>336.4</course>
+       <speed>3.59</speed>
+     </trkpt>
+     <trkpt lat=" 41.854795" lon="-87.568445">
+       <ele>180.9</ele>
+       <time>2022-09-17T10:19:34</time>
+       <course>337.8</course>
+       <speed>3.57</speed>
+     </trkpt>
+     <trkpt lat=" 41.854802" lon="-87.568327">
+       <ele>180.8</ele>
+       <time>2022-09-17T10:19:39</time>
+       <course>343.0</course>
+       <speed>3.14</speed>
+     </trkpt>
+     <trkpt lat=" 41.854808" lon="-87.568223">
+       <ele>180.6</ele>
+       <time>2022-09-17T10:19:44</time>
+       <course>346.8</course>
+       <speed>3.38</speed>
+     </trkpt>
+     <trkpt lat=" 41.854815" lon="-87.568108">
+       <ele>180.4</ele>
+       <time>2022-09-17T10:19:49</time>
+       <course>349.9</course>
+       <speed>3.7</speed>
+     </trkpt>
+     <trkpt lat=" 41.854818" lon="-87.568000">
+       <ele>180.4</ele>
+       <time>2022-09-17T10:19:54</time>
+       <course>353.9</course>
+       <speed>3.44</speed>
+     </trkpt>
+     <trkpt lat=" 41.854823" lon="-87.567892">
+       <ele>180.0</ele>
+       <time>2022-09-17T10:19:59</time>
+       <course>359.9</course>
+       <speed>3.47</speed>
+     </trkpt>
+     <trkpt lat=" 41.854828" lon="-87.567810">
+       <ele>180.8</ele>
+       <time>2022-09-17T10:20:04</time>
+       <course>3.9</course>
+       <speed>3.06</speed>
+     </trkpt>
+     <trkpt lat=" 41.854830" lon="-87.567702">
+       <ele>182.0</ele>
+       <time>2022-09-17T10:20:09</time>
+       <course>7.9</course>
+       <speed>2.81</speed>
+     </trkpt>
+     <trkpt lat=" 41.854825" lon="-87.567610">
+       <ele>182.7</ele>
+       <time>2022-09-17T10:20:14</time>
+       <course>11.6</course>
+       <speed>2.93</speed>
+     </trkpt>
+     <trkpt lat=" 41.854822" lon="-87.567535">
+       <ele>182.7</ele>
+       <time>2022-09-17T10:20:19</time>
+       <course>9.3</course>
+       <speed>3.25</speed>
+     </trkpt>
+     <trkpt lat=" 41.854823" lon="-87.567422">
+       <ele>182.7</ele>
+       <time>2022-09-17T10:20:24</time>
+       <course>9.4</course>
+       <speed>3.13</speed>
+     </trkpt>
+     <trkpt lat=" 41.854820" lon="-87.567330">
+       <ele>183.3</ele>
+       <time>2022-09-17T10:20:29</time>
+       <course>9.4</course>
+       <speed>2.71</speed>
+     </trkpt>
+     <trkpt lat=" 41.854820" lon="-87.567242">
+       <ele>183.2</ele>
+       <time>2022-09-17T10:20:34</time>
+       <course>10.3</course>
+       <speed>2.85</speed>
+     </trkpt>
+     <trkpt lat=" 41.854820" lon="-87.567137">
+       <ele>182.1</ele>
+       <time>2022-09-17T10:20:39</time>
+       <course>12.1</course>
+       <speed>3.23</speed>
+     </trkpt>
+     <trkpt lat=" 41.854817" lon="-87.567043">
+       <ele>182.3</ele>
+       <time>2022-09-17T10:20:44</time>
+       <course>13.6</course>
+       <speed>3.54</speed>
+     </trkpt>
+     <trkpt lat=" 41.854808" lon="-87.566950">
+       <ele>181.9</ele>
+       <time>2022-09-17T10:20:49</time>
+       <course>13.1</course>
+       <speed>3.16</speed>
+     </trkpt>
+     <trkpt lat=" 41.854793" lon="-87.566850">
+       <ele>182.0</ele>
+       <time>2022-09-17T10:20:54</time>
+       <course>9.0</course>
+       <speed>3.22</speed>
+     </trkpt>
+     <trkpt lat=" 41.854788" lon="-87.566757">
+       <ele>182.1</ele>
+       <time>2022-09-17T10:20:59</time>
+       <course>9.0</course>
+       <speed>2.56</speed>
+     </trkpt>
+     <trkpt lat=" 41.854788" lon="-87.566667">
+       <ele>182.2</ele>
+       <time>2022-09-17T10:21:04</time>
+       <course>10.7</course>
+       <speed>2.9</speed>
+     </trkpt>
+     <trkpt lat=" 41.854782" lon="-87.566572">
+       <ele>182.8</ele>
+       <time>2022-09-17T10:21:09</time>
+       <course>12.9</course>
+       <speed>3.05</speed>
+     </trkpt>
+     <trkpt lat=" 41.854777" lon="-87.566475">
+       <ele>183.5</ele>
+       <time>2022-09-17T10:21:14</time>
+       <course>17.4</course>
+       <speed>3.03</speed>
+     </trkpt>
+     <trkpt lat=" 41.854763" lon="-87.566400">
+       <ele>183.4</ele>
+       <time>2022-09-17T10:21:19</time>
+       <course>12.7</course>
+       <speed>3.04</speed>
+     </trkpt>
+     <trkpt lat=" 41.854765" lon="-87.566287">
+       <ele>183.3</ele>
+       <time>2022-09-17T10:21:24</time>
+       <course>13.8</course>
+       <speed>3.07</speed>
+     </trkpt>
+     <trkpt lat=" 41.854768" lon="-87.566197">
+       <ele>182.9</ele>
+       <time>2022-09-17T10:21:29</time>
+       <course>18.6</course>
+       <speed>2.7</speed>
+     </trkpt>
+     <trkpt lat=" 41.854767" lon="-87.566105">
+       <ele>183.0</ele>
+       <time>2022-09-17T10:21:34</time>
+       <course>23.0</course>
+       <speed>3.15</speed>
+     </trkpt>
+     <trkpt lat=" 41.854763" lon="-87.566015">
+       <ele>183.3</ele>
+       <time>2022-09-17T10:21:39</time>
+       <course>20.8</course>
+       <speed>2.78</speed>
+     </trkpt>
+     <trkpt lat=" 41.854762" lon="-87.565915">
+       <ele>182.7</ele>
+       <time>2022-09-17T10:21:44</time>
+       <course>21.5</course>
+       <speed>2.98</speed>
+     </trkpt>
+     <trkpt lat=" 41.854770" lon="-87.565823">
+       <ele>182.1</ele>
+       <time>2022-09-17T10:21:49</time>
+       <course>21.2</course>
+       <speed>3.23</speed>
+     </trkpt>
+     <trkpt lat=" 41.854772" lon="-87.565735">
+       <ele>182.1</ele>
+       <time>2022-09-17T10:21:54</time>
+       <course>18.7</course>
+       <speed>2.85</speed>
+     </trkpt>
+     <trkpt lat=" 41.854772" lon="-87.565647">
+       <ele>182.4</ele>
+       <time>2022-09-17T10:21:59</time>
+       <course>20.9</course>
+       <speed>3.0</speed>
+     </trkpt>
+     <trkpt lat=" 41.854772" lon="-87.565560">
+       <ele>183.5</ele>
+       <time>2022-09-17T10:22:04</time>
+       <course>23.1</course>
+       <speed>2.9</speed>
+     </trkpt>
+     <trkpt lat=" 41.854770" lon="-87.565477">
+       <ele>184.5</ele>
+       <time>2022-09-17T10:22:09</time>
+       <course>21.3</course>
+       <speed>3.01</speed>
+     </trkpt>
+     <trkpt lat=" 41.854765" lon="-87.565392">
+       <ele>185.2</ele>
+       <time>2022-09-17T10:22:14</time>
+       <course>18.4</course>
+       <speed>2.62</speed>
+     </trkpt>
+     <trkpt lat=" 41.854772" lon="-87.565305">
+       <ele>185.0</ele>
+       <time>2022-09-17T10:22:19</time>
+       <course>17.7</course>
+       <speed>2.83</speed>
+     </trkpt>
+     <trkpt lat=" 41.854773" lon="-87.565222">
+       <ele>184.6</ele>
+       <time>2022-09-17T10:22:24</time>
+       <course>19.4</course>
+       <speed>2.91</speed>
+     </trkpt>
+     <trkpt lat=" 41.854778" lon="-87.565135">
+       <ele>184.1</ele>
+       <time>2022-09-17T10:22:29</time>
+       <course>18.3</course>
+       <speed>2.49</speed>
+     </trkpt>
+     <trkpt lat=" 41.854778" lon="-87.565057">
+       <ele>184.1</ele>
+       <time>2022-09-17T10:22:34</time>
+       <course>15.8</course>
+       <speed>2.56</speed>
+     </trkpt>
+     <trkpt lat=" 41.854777" lon="-87.564978">
+       <ele>184.5</ele>
+       <time>2022-09-17T10:22:39</time>
+       <course>12.3</course>
+       <speed>2.57</speed>
+     </trkpt>
+     <trkpt lat=" 41.854783" lon="-87.564897">
+       <ele>184.5</ele>
+       <time>2022-09-17T10:22:44</time>
+       <course>11.6</course>
+       <speed>2.55</speed>
+     </trkpt>
+     <trkpt lat=" 41.854785" lon="-87.564815">
+       <ele>184.5</ele>
+       <time>2022-09-17T10:22:49</time>
+       <course>11.7</course>
+       <speed>2.54</speed>
+     </trkpt>
+     <trkpt lat=" 41.854788" lon="-87.564730">
+       <ele>184.1</ele>
+       <time>2022-09-17T10:22:54</time>
+       <course>13.1</course>
+       <speed>3.01</speed>
+     </trkpt>
+     <trkpt lat=" 41.854797" lon="-87.564647">
+       <ele>183.7</ele>
+       <time>2022-09-17T10:22:59</time>
+       <course>13.5</course>
+       <speed>2.65</speed>
+     </trkpt>
+     <trkpt lat=" 41.854795" lon="-87.564560">
+       <ele>184.1</ele>
+       <time>2022-09-17T10:23:04</time>
+       <course>11.8</course>
+       <speed>2.92</speed>
+     </trkpt>
+     <trkpt lat=" 41.854798" lon="-87.564470">
+       <ele>184.0</ele>
+       <time>2022-09-17T10:23:09</time>
+       <course>11.9</course>
+       <speed>3.0</speed>
+     </trkpt>
+     <trkpt lat=" 41.854798" lon="-87.564378">
+       <ele>184.4</ele>
+       <time>2022-09-17T10:23:14</time>
+       <course>14.3</course>
+       <speed>3.06</speed>
+     </trkpt>
+     <trkpt lat=" 41.854798" lon="-87.564287">
+       <ele>185.2</ele>
+       <time>2022-09-17T10:23:19</time>
+       <course>15.9</course>
+       <speed>2.94</speed>
+     </trkpt>
+     <trkpt lat=" 41.854800" lon="-87.564192">
+       <ele>185.3</ele>
+       <time>2022-09-17T10:23:24</time>
+       <course>17.5</course>
+       <speed>3.3</speed>
+     </trkpt>
+     <trkpt lat=" 41.854803" lon="-87.564097">
+       <ele>185.4</ele>
+       <time>2022-09-17T10:23:29</time>
+       <course>19.9</course>
+       <speed>3.23</speed>
+     </trkpt>
+     <trkpt lat=" 41.854803" lon="-87.564017">
+       <ele>185.3</ele>
+       <time>2022-09-17T10:23:34</time>
+       <course>21.8</course>
+       <speed>3.39</speed>
+     </trkpt>
+     <trkpt lat=" 41.854797" lon="-87.563897">
+       <ele>185.0</ele>
+       <time>2022-09-17T10:23:39</time>
+       <course>25.0</course>
+       <speed>2.82</speed>
+     </trkpt>
+     <trkpt lat=" 41.854798" lon="-87.563800">
+       <ele>184.4</ele>
+       <time>2022-09-17T10:23:44</time>
+       <course>31.8</course>
+       <speed>3.16</speed>
+     </trkpt>
+     <trkpt lat=" 41.854790" lon="-87.563703">
+       <ele>184.1</ele>
+       <time>2022-09-17T10:23:49</time>
+       <course>38.0</course>
+       <speed>3.06</speed>
+     </trkpt>
+     <trkpt lat=" 41.854785" lon="-87.563610">
+       <ele>184.4</ele>
+       <time>2022-09-17T10:23:54</time>
+       <course>43.9</course>
+       <speed>3.01</speed>
+     </trkpt>
+     <trkpt lat=" 41.854772" lon="-87.563517">
+       <ele>184.6</ele>
+       <time>2022-09-17T10:23:59</time>
+       <course>46.2</course>
+       <speed>3.18</speed>
+     </trkpt>
+     <trkpt lat=" 41.854750" lon="-87.563417">
+       <ele>185.0</ele>
+       <time>2022-09-17T10:24:04</time>
+       <course>48.8</course>
+       <speed>3.4</speed>
+     </trkpt>
+     <trkpt lat=" 41.854718" lon="-87.563323">
+       <ele>185.8</ele>
+       <time>2022-09-17T10:24:09</time>
+       <course>50.6</course>
+       <speed>3.21</speed>
+     </trkpt>
+     <trkpt lat=" 41.854677" lon="-87.563230">
+       <ele>185.3</ele>
+       <time>2022-09-17T10:24:14</time>
+       <course>68.3</course>
+       <speed>3.45</speed>
+     </trkpt>
+     <trkpt lat=" 41.854610" lon="-87.563167">
+       <ele>184.6</ele>
+       <time>2022-09-17T10:24:19</time>
+       <course>78.6</course>
+       <speed>2.92</speed>
+     </trkpt>
+     <trkpt lat=" 41.854537" lon="-87.563137">
+       <ele>184.2</ele>
+       <time>2022-09-17T10:24:24</time>
+       <course>84.9</course>
+       <speed>2.82</speed>
+     </trkpt>
+     <trkpt lat=" 41.854482" lon="-87.563133">
+       <ele>184.0</ele>
+       <time>2022-09-17T10:24:29</time>
+       <course>76.5</course>
+       <speed>1.99</speed>
+     </trkpt>
+     <trkpt lat=" 41.854435" lon="-87.563135">
+       <ele>184.6</ele>
+       <time>2022-09-17T10:24:34</time>
+       <course>70.7</course>
+       <speed>1.78</speed>
+     </trkpt>
+     <trkpt lat=" 41.854402" lon="-87.563123">
+       <ele>185.0</ele>
+       <time>2022-09-17T10:24:39</time>
+       <course>71.0</course>
+       <speed>1.36</speed>
+     </trkpt>
+     <trkpt lat=" 41.854375" lon="-87.563117">
+       <ele>185.3</ele>
+       <time>2022-09-17T10:24:44</time>
+       <course>68.7</course>
+       <speed>1.07</speed>
+     </trkpt>
+     <trkpt lat=" 41.854352" lon="-87.563110">
+       <ele>185.6</ele>
+       <time>2022-09-17T10:24:49</time>
+       <course>66.6</course>
+       <speed>1.07</speed>
+     </trkpt>
+     <trkpt lat=" 41.854335" lon="-87.563112">
+       <ele>185.6</ele>
+       <time>2022-09-17T10:24:54</time>
+       <course>58.3</course>
+       <speed>0.6</speed>
+     </trkpt>
+     <trkpt lat=" 41.854325" lon="-87.563112">
+       <ele>185.4</ele>
+       <time>2022-09-17T10:24:59</time>
+       <course>52.8</course>
+       <speed>0.42</speed>
+     </trkpt>
+     <trkpt lat=" 41.854318" lon="-87.563105">
+       <ele>185.4</ele>
+       <time>2022-09-17T10:25:04</time>
+       <course>50.3</course>
+       <speed>0.48</speed>
+     </trkpt>
+     <trkpt lat=" 41.854317" lon="-87.563098">
+       <ele>185.2</ele>
+       <time>2022-09-17T10:25:09</time>
+       <course>45.3</course>
+       <speed>0.28</speed>
+     </trkpt>
+     <trkpt lat=" 41.854318" lon="-87.563090">
+       <ele>185.1</ele>
+       <time>2022-09-17T10:25:14</time>
+       <course>42.5</course>
+       <speed>0.38</speed>
+     </trkpt>
+     <trkpt lat=" 41.854318" lon="-87.563083">
+       <ele>185.2</ele>
+       <time>2022-09-17T10:25:19</time>
+       <course>33.7</course>
+       <speed>0.26</speed>
+     </trkpt>
+     <trkpt lat=" 41.854325" lon="-87.563077">
+       <ele>184.8</ele>
+       <time>2022-09-17T10:25:24</time>
+       <course>23.3</course>
+       <speed>0.35</speed>
+     </trkpt>
+     <trkpt lat=" 41.854330" lon="-87.563063">
+       <ele>184.7</ele>
+       <time>2022-09-17T10:25:29</time>
+       <course>15.0</course>
+       <speed>0.47</speed>
+     </trkpt>
+     <trkpt lat=" 41.854333" lon="-87.563048">
+       <ele>184.6</ele>
+       <time>2022-09-17T10:25:34</time>
+       <course>5.8</course>
+       <speed>0.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.854335" lon="-87.563037">
+       <ele>184.3</ele>
+       <time>2022-09-17T10:25:39</time>
+       <course>355.9</course>
+       <speed>0.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.854330" lon="-87.563010">
+       <ele>184.3</ele>
+       <time>2022-09-17T10:25:44</time>
+       <course>349.3</course>
+       <speed>1.06</speed>
+     </trkpt>
+     <trkpt lat=" 41.854317" lon="-87.562968">
+       <ele>184.8</ele>
+       <time>2022-09-17T10:25:49</time>
+       <course>345.2</course>
+       <speed>1.68</speed>
+     </trkpt>
+     <trkpt lat=" 41.854295" lon="-87.562922">
+       <ele>185.1</ele>
+       <time>2022-09-17T10:25:54</time>
+       <course>339.6</course>
+       <speed>2.13</speed>
+     </trkpt>
+     <trkpt lat=" 41.854270" lon="-87.562860">
+       <ele>185.3</ele>
+       <time>2022-09-17T10:25:59</time>
+       <course>333.7</course>
+       <speed>2.51</speed>
+     </trkpt>
+     <trkpt lat=" 41.854233" lon="-87.562783">
+       <ele>185.4</ele>
+       <time>2022-09-17T10:26:04</time>
+       <course>322.7</course>
+       <speed>3.37</speed>
+     </trkpt>
+     <trkpt lat=" 41.854207" lon="-87.562687">
+       <ele>185.6</ele>
+       <time>2022-09-17T10:26:09</time>
+       <course>319.9</course>
+       <speed>3.55</speed>
+     </trkpt>
+     <trkpt lat=" 41.854188" lon="-87.562573">
+       <ele>185.5</ele>
+       <time>2022-09-17T10:26:14</time>
+       <course>312.4</course>
+       <speed>3.98</speed>
+     </trkpt>
+     <trkpt lat=" 41.854167" lon="-87.562445">
+       <ele>185.5</ele>
+       <time>2022-09-17T10:26:19</time>
+       <course>307.7</course>
+       <speed>4.3</speed>
+     </trkpt>
+     <trkpt lat=" 41.854158" lon="-87.562308">
+       <ele>184.9</ele>
+       <time>2022-09-17T10:26:24</time>
+       <course>309.0</course>
+       <speed>4.11</speed>
+     </trkpt>
+     <trkpt lat=" 41.854153" lon="-87.562178">
+       <ele>185.2</ele>
+       <time>2022-09-17T10:26:29</time>
+       <course>304.3</course>
+       <speed>4.6</speed>
+     </trkpt>
+     <trkpt lat=" 41.854152" lon="-87.562032">
+       <ele>185.1</ele>
+       <time>2022-09-17T10:26:34</time>
+       <course>304.3</course>
+       <speed>4.75</speed>
+     </trkpt>
+     <trkpt lat=" 41.854158" lon="-87.561888">
+       <ele>185.0</ele>
+       <time>2022-09-17T10:26:39</time>
+       <course>298.0</course>
+       <speed>4.88</speed>
+     </trkpt>
+     <trkpt lat=" 41.854165" lon="-87.561740">
+       <ele>184.8</ele>
+       <time>2022-09-17T10:26:44</time>
+       <course>301.6</course>
+       <speed>4.64</speed>
+     </trkpt>
+     <trkpt lat=" 41.854167" lon="-87.561625">
+       <ele>184.8</ele>
+       <time>2022-09-17T10:26:49</time>
+       <course>299.7</course>
+       <speed>4.43</speed>
+     </trkpt>
+     <trkpt lat=" 41.854178" lon="-87.561452">
+       <ele>184.5</ele>
+       <time>2022-09-17T10:26:54</time>
+       <course>298.4</course>
+       <speed>4.45</speed>
+     </trkpt>
+     <trkpt lat=" 41.854183" lon="-87.561318">
+       <ele>184.5</ele>
+       <time>2022-09-17T10:26:59</time>
+       <course>296.1</course>
+       <speed>4.5</speed>
+     </trkpt>
+     <trkpt lat=" 41.854193" lon="-87.561177">
+       <ele>184.6</ele>
+       <time>2022-09-17T10:27:04</time>
+       <course>297.0</course>
+       <speed>4.55</speed>
+     </trkpt>
+     <trkpt lat=" 41.854203" lon="-87.561040">
+       <ele>184.7</ele>
+       <time>2022-09-17T10:27:09</time>
+       <course>297.7</course>
+       <speed>4.33</speed>
+     </trkpt>
+     <trkpt lat=" 41.854207" lon="-87.560902">
+       <ele>184.9</ele>
+       <time>2022-09-17T10:27:14</time>
+       <course>293.1</course>
+       <speed>4.39</speed>
+     </trkpt>
+     <trkpt lat=" 41.854215" lon="-87.560765">
+       <ele>185.2</ele>
+       <time>2022-09-17T10:27:19</time>
+       <course>288.1</course>
+       <speed>4.4</speed>
+     </trkpt>
+     <trkpt lat=" 41.854233" lon="-87.560623">
+       <ele>185.3</ele>
+       <time>2022-09-17T10:27:24</time>
+       <course>291.4</course>
+       <speed>4.26</speed>
+     </trkpt>
+     <trkpt lat=" 41.854253" lon="-87.560493">
+       <ele>185.4</ele>
+       <time>2022-09-17T10:27:29</time>
+       <course>302.9</course>
+       <speed>4.18</speed>
+     </trkpt>
+     <trkpt lat=" 41.854255" lon="-87.560365">
+       <ele>185.2</ele>
+       <time>2022-09-17T10:27:34</time>
+       <course>302.4</course>
+       <speed>4.21</speed>
+     </trkpt>
+     <trkpt lat=" 41.854240" lon="-87.560235">
+       <ele>185.6</ele>
+       <time>2022-09-17T10:27:39</time>
+       <course>306.6</course>
+       <speed>4.0</speed>
+     </trkpt>
+     <trkpt lat=" 41.854210" lon="-87.560118">
+       <ele>185.7</ele>
+       <time>2022-09-17T10:27:44</time>
+       <course>299.6</course>
+       <speed>3.87</speed>
+     </trkpt>
+     <trkpt lat=" 41.854183" lon="-87.560002">
+       <ele>185.5</ele>
+       <time>2022-09-17T10:27:49</time>
+       <course>296.8</course>
+       <speed>3.78</speed>
+     </trkpt>
+     <trkpt lat=" 41.854158" lon="-87.559895">
+       <ele>185.1</ele>
+       <time>2022-09-17T10:27:54</time>
+       <course>293.7</course>
+       <speed>3.73</speed>
+     </trkpt>
+     <trkpt lat=" 41.854128" lon="-87.559787">
+       <ele>185.1</ele>
+       <time>2022-09-17T10:27:59</time>
+       <course>288.6</course>
+       <speed>3.67</speed>
+     </trkpt>
+     <trkpt lat=" 41.854093" lon="-87.559658">
+       <ele>185.1</ele>
+       <time>2022-09-17T10:28:04</time>
+       <course>281.2</course>
+       <speed>3.45</speed>
+     </trkpt>
+     <trkpt lat=" 41.854068" lon="-87.559555">
+       <ele>185.4</ele>
+       <time>2022-09-17T10:28:09</time>
+       <course>279.6</course>
+       <speed>3.52</speed>
+     </trkpt>
+     <trkpt lat=" 41.854042" lon="-87.559457">
+       <ele>185.3</ele>
+       <time>2022-09-17T10:28:14</time>
+       <course>275.5</course>
+       <speed>3.75</speed>
+     </trkpt>
+     <trkpt lat=" 41.854015" lon="-87.559358">
+       <ele>185.5</ele>
+       <time>2022-09-17T10:28:19</time>
+       <course>266.7</course>
+       <speed>3.47</speed>
+     </trkpt>
+     <trkpt lat=" 41.853998" lon="-87.559257">
+       <ele>185.5</ele>
+       <time>2022-09-17T10:28:24</time>
+       <course>255.3</course>
+       <speed>3.53</speed>
+     </trkpt>
+     <trkpt lat=" 41.853995" lon="-87.559157">
+       <ele>185.1</ele>
+       <time>2022-09-17T10:28:29</time>
+       <course>253.4</course>
+       <speed>3.28</speed>
+     </trkpt>
+     <trkpt lat=" 41.853988" lon="-87.559058">
+       <ele>184.9</ele>
+       <time>2022-09-17T10:28:34</time>
+       <course>250.9</course>
+       <speed>3.21</speed>
+     </trkpt>
+     <trkpt lat=" 41.853985" lon="-87.558963">
+       <ele>185.2</ele>
+       <time>2022-09-17T10:28:39</time>
+       <course>250.6</course>
+       <speed>3.25</speed>
+     </trkpt>
+     <trkpt lat=" 41.853983" lon="-87.558862">
+       <ele>185.6</ele>
+       <time>2022-09-17T10:28:44</time>
+       <course>256.3</course>
+       <speed>3.32</speed>
+     </trkpt>
+     <trkpt lat=" 41.853975" lon="-87.558762">
+       <ele>186.0</ele>
+       <time>2022-09-17T10:28:49</time>
+       <course>259.0</course>
+       <speed>3.27</speed>
+     </trkpt>
+     <trkpt lat=" 41.853962" lon="-87.558660">
+       <ele>186.1</ele>
+       <time>2022-09-17T10:28:54</time>
+       <course>260.0</course>
+       <speed>3.3</speed>
+     </trkpt>
+     <trkpt lat=" 41.853938" lon="-87.558553">
+       <ele>186.1</ele>
+       <time>2022-09-17T10:28:59</time>
+       <course>254.5</course>
+       <speed>3.38</speed>
+     </trkpt>
+     <trkpt lat=" 41.853920" lon="-87.558442">
+       <ele>185.9</ele>
+       <time>2022-09-17T10:29:04</time>
+       <course>251.7</course>
+       <speed>3.79</speed>
+     </trkpt>
+     <trkpt lat=" 41.853890" lon="-87.558325">
+       <ele>186.1</ele>
+       <time>2022-09-17T10:29:09</time>
+       <course>242.6</course>
+       <speed>4.08</speed>
+     </trkpt>
+     <trkpt lat=" 41.853862" lon="-87.558200">
+       <ele>186.5</ele>
+       <time>2022-09-17T10:29:14</time>
+       <course>236.8</course>
+       <speed>4.38</speed>
+     </trkpt>
+     <trkpt lat=" 41.853840" lon="-87.558075">
+       <ele>186.6</ele>
+       <time>2022-09-17T10:29:19</time>
+       <course>236.8</course>
+       <speed>4.11</speed>
+     </trkpt>
+     <trkpt lat=" 41.853810" lon="-87.557960">
+       <ele>186.1</ele>
+       <time>2022-09-17T10:29:24</time>
+       <course>235.8</course>
+       <speed>4.2</speed>
+     </trkpt>
+     <trkpt lat=" 41.853768" lon="-87.557848">
+       <ele>186.3</ele>
+       <time>2022-09-17T10:29:29</time>
+       <course>231.6</course>
+       <speed>4.37</speed>
+     </trkpt>
+     <trkpt lat=" 41.853728" lon="-87.557727">
+       <ele>186.3</ele>
+       <time>2022-09-17T10:29:34</time>
+       <course>230.4</course>
+       <speed>4.41</speed>
+     </trkpt>
+     <trkpt lat=" 41.853688" lon="-87.557603">
+       <ele>186.2</ele>
+       <time>2022-09-17T10:29:39</time>
+       <course>231.7</course>
+       <speed>4.27</speed>
+     </trkpt>
+     <trkpt lat=" 41.853635" lon="-87.557490">
+       <ele>186.0</ele>
+       <time>2022-09-17T10:29:44</time>
+       <course>222.9</course>
+       <speed>4.46</speed>
+     </trkpt>
+     <trkpt lat=" 41.853588" lon="-87.557363">
+       <ele>186.1</ele>
+       <time>2022-09-17T10:29:49</time>
+       <course>219.6</course>
+       <speed>4.6</speed>
+     </trkpt>
+     <trkpt lat=" 41.853543" lon="-87.557238">
+       <ele>186.2</ele>
+       <time>2022-09-17T10:29:54</time>
+       <course>223.8</course>
+       <speed>4.66</speed>
+     </trkpt>
+     <trkpt lat=" 41.853492" lon="-87.557117">
+       <ele>186.4</ele>
+       <time>2022-09-17T10:29:59</time>
+       <course>232.8</course>
+       <speed>4.52</speed>
+     </trkpt>
+     <trkpt lat=" 41.853420" lon="-87.557028">
+       <ele>186.0</ele>
+       <time>2022-09-17T10:30:04</time>
+       <course>232.2</course>
+       <speed>4.26</speed>
+     </trkpt>
+     <trkpt lat=" 41.853343" lon="-87.556945">
+       <ele>185.2</ele>
+       <time>2022-09-17T10:30:09</time>
+       <course>236.6</course>
+       <speed>4.08</speed>
+     </trkpt>
+     <trkpt lat=" 41.853262" lon="-87.556885">
+       <ele>184.6</ele>
+       <time>2022-09-17T10:30:14</time>
+       <course>228.0</course>
+       <speed>3.87</speed>
+     </trkpt>
+     <trkpt lat=" 41.853188" lon="-87.556820">
+       <ele>184.4</ele>
+       <time>2022-09-17T10:30:19</time>
+       <course>226.2</course>
+       <speed>3.81</speed>
+     </trkpt>
+     <trkpt lat=" 41.853115" lon="-87.556757">
+       <ele>184.1</ele>
+       <time>2022-09-17T10:30:24</time>
+       <course>229.6</course>
+       <speed>3.79</speed>
+     </trkpt>
+     <trkpt lat=" 41.853045" lon="-87.556682">
+       <ele>183.6</ele>
+       <time>2022-09-17T10:30:29</time>
+       <course>258.9</course>
+       <speed>3.38</speed>
+     </trkpt>
+     <trkpt lat=" 41.852968" lon="-87.556662">
+       <ele>183.4</ele>
+       <time>2022-09-17T10:30:34</time>
+       <course>282.1</course>
+       <speed>2.81</speed>
+     </trkpt>
+     <trkpt lat=" 41.852922" lon="-87.556717">
+       <ele>183.7</ele>
+       <time>2022-09-17T10:30:39</time>
+       <course>279.3</course>
+       <speed>2.36</speed>
+     </trkpt>
+     <trkpt lat=" 41.852887" lon="-87.556757">
+       <ele>183.8</ele>
+       <time>2022-09-17T10:30:44</time>
+       <course>278.3</course>
+       <speed>2.06</speed>
+     </trkpt>
+     <trkpt lat=" 41.852857" lon="-87.556798">
+       <ele>184.0</ele>
+       <time>2022-09-17T10:30:49</time>
+       <course>262.9</course>
+       <speed>1.82</speed>
+     </trkpt>
+     <trkpt lat=" 41.852825" lon="-87.556823">
+       <ele>184.2</ele>
+       <time>2022-09-17T10:30:54</time>
+       <course>258.9</course>
+       <speed>1.31</speed>
+     </trkpt>
+     <trkpt lat=" 41.852797" lon="-87.556838">
+       <ele>184.1</ele>
+       <time>2022-09-17T10:30:59</time>
+       <course>256.0</course>
+       <speed>1.03</speed>
+     </trkpt>
+     <trkpt lat=" 41.852775" lon="-87.556855">
+       <ele>184.0</ele>
+       <time>2022-09-17T10:31:04</time>
+       <course>240.6</course>
+       <speed>1.0</speed>
+     </trkpt>
+     <trkpt lat=" 41.852755" lon="-87.556870">
+       <ele>184.1</ele>
+       <time>2022-09-17T10:31:09</time>
+       <course>221.3</course>
+       <speed>0.78</speed>
+     </trkpt>
+     <trkpt lat=" 41.852733" lon="-87.556860">
+       <ele>184.2</ele>
+       <time>2022-09-17T10:31:14</time>
+       <course>201.5</course>
+       <speed>1.23</speed>
+     </trkpt>
+     <trkpt lat=" 41.852708" lon="-87.556827">
+       <ele>184.2</ele>
+       <time>2022-09-17T10:31:19</time>
+       <course>189.3</course>
+       <speed>1.88</speed>
+     </trkpt>
+     <trkpt lat=" 41.852688" lon="-87.556763">
+       <ele>184.3</ele>
+       <time>2022-09-17T10:31:24</time>
+       <course>169.9</course>
+       <speed>2.55</speed>
+     </trkpt>
+     <trkpt lat=" 41.852667" lon="-87.556675">
+       <ele>184.3</ele>
+       <time>2022-09-17T10:31:29</time>
+       <course>139.5</course>
+       <speed>3.24</speed>
+     </trkpt>
+     <trkpt lat=" 41.852703" lon="-87.556582">
+       <ele>183.9</ele>
+       <time>2022-09-17T10:31:34</time>
+       <course>144.2</course>
+       <speed>3.39</speed>
+     </trkpt>
+     <trkpt lat=" 41.852767" lon="-87.556503">
+       <ele>183.3</ele>
+       <time>2022-09-17T10:31:39</time>
+       <course>173.6</course>
+       <speed>3.68</speed>
+     </trkpt>
+     <trkpt lat=" 41.852805" lon="-87.556403">
+       <ele>183.7</ele>
+       <time>2022-09-17T10:31:44</time>
+       <course>189.4</course>
+       <speed>3.72</speed>
+     </trkpt>
+     <trkpt lat=" 41.852830" lon="-87.556290">
+       <ele>184.1</ele>
+       <time>2022-09-17T10:31:49</time>
+       <course>200.7</course>
+       <speed>3.81</speed>
+     </trkpt>
+     <trkpt lat=" 41.852858" lon="-87.556175">
+       <ele>184.6</ele>
+       <time>2022-09-17T10:31:54</time>
+       <course>218.3</course>
+       <speed>3.88</speed>
+     </trkpt>
+     <trkpt lat=" 41.852878" lon="-87.556058">
+       <ele>184.9</ele>
+       <time>2022-09-17T10:31:59</time>
+       <course>238.6</course>
+       <speed>3.89</speed>
+     </trkpt>
+     <trkpt lat=" 41.852882" lon="-87.555942">
+       <ele>185.3</ele>
+       <time>2022-09-17T10:32:04</time>
+       <course>251.4</course>
+       <speed>3.93</speed>
+     </trkpt>
+     <trkpt lat=" 41.852872" lon="-87.555815">
+       <ele>185.4</ele>
+       <time>2022-09-17T10:32:09</time>
+       <course>257.9</course>
+       <speed>4.16</speed>
+     </trkpt>
+     <trkpt lat=" 41.852873" lon="-87.555680">
+       <ele>185.7</ele>
+       <time>2022-09-17T10:32:14</time>
+       <course>299.7</course>
+       <speed>4.6</speed>
+     </trkpt>
+     <trkpt lat=" 41.852837" lon="-87.555573">
+       <ele>185.3</ele>
+       <time>2022-09-17T10:32:19</time>
+       <course>358.8</course>
+       <speed>3.91</speed>
+     </trkpt>
+     <trkpt lat=" 41.852758" lon="-87.555550">
+       <ele>185.0</ele>
+       <time>2022-09-17T10:32:24</time>
+       <course>72.1</course>
+       <speed>2.92</speed>
+     </trkpt>
+     <trkpt lat=" 41.852735" lon="-87.555620">
+       <ele>183.9</ele>
+       <time>2022-09-17T10:32:29</time>
+       <course>117.3</course>
+       <speed>2.88</speed>
+     </trkpt>
+   </trkseg>
+  </trk>
+</gpx>

@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="eng-US">
+ <head>
+  <title>Planxty status PlanxtyPI</title>
+ <body>
+<label>Time: </label> %displaytime </label> &nbsp;&nbsp; %displayquality &nbsp;&nbsp; Lat: %displaylat &nbsp;&nbsp; Long: %displaylong
+<br><br>
+<label>Route: </label> %gpsroute <label>&nbsp;&nbsp; To Waypoint: </label>%waypoint
+<br><br>
+   <table>
+     <tr>
+        <th></th>
+        <th>Speed</th>
+	    <th>heading</th>
+        <th>heel angle</th>
+        <th>pitch</th>
+     <tr>
+
+  
+     <tr>
+        <td>Boat</td>
+        <td><center>%boatspeed</center></td>
+        <td><center>%boatheading</center></td>
+        <td><center>%heelangle</center></td>
+        <td><center>%pitch</center></td>
+     <tr></tr>
+     <tr></tr>
+     <tr>
+        <th></th>
+        <th>Speed</th>
+	    <th>heading</th>
+        <th>Distance to Mark</th>
+        <th>Bearing to Mark</th>
+     <tr>
+
+     <tr>
+        <td>GPS</td>
+        <td><center>%gpsspeed</center></td>
+        <td><center>%gpsheading</center></td>
+	    <td><center>%gpsdistancetomark</center></td>
+        <td><center>%gpsbearingtomark</center></td>
+      </tr>
+      
+      <tr></tr>
+      <tr></tr>
+      
+      <tr>
+        <th>Heading Data</th>
+        <th>Now</th>
+        <th>Mode</th>
+        <th>Min</th>
+        <th>Max</th>
+      </tr>
+      
+      <tr>
+        <td><center>Stbd upwind</center></td>
+        <td><center>%stbdUpwindnow</center></td>
+        <td><center>%stbdUpwindmean</center></td>
+        <td><center>%stbdUpwindmin</center></td>
+        <td><center>%stbdUpwindmax</center></td>
+    </tr>
+    <tr>
+        <td><center>Port upwind</center></td>
+        <td><center>%portUpwindnow</center></td>
+        <td><center>%portUpwindmean</center></td>
+        <td><center>%portUpwindmin</center></td>
+        <td><center>%portUpwindmax</center></td>
+    </tr>
+      <tr>
+        <td><center>Stbd down wind</center></td>
+        <td><center>%stbdDownwindnow</center></td>
+        <td><center>%stbdDownwindmean</center></td>
+        <td><center>%stbdDownwindmin</center></td>
+        <td><center>%stbdDownwindmax</center></td>
+    </tr>
+    <tr>
+        <td><center>Port down wind</center></td>
+        <td><center>%portDownwindnow</center></td>
+        <td><center>%portDownwindmean</center></td>
+        <td><center>%portDownwindmin</center></td>
+        <td><center>%portDownwindmax</center></td>
+    </tr>
+    
+    <tr></tr>
+    <tr></tr>
+    
+    <tr>
+        <th>Laylines</th>
+        <th>Distance</th>
+        <th>Time</th>
+    </tr>
+    <tr>
+        <td>Starboard Tack</td>
+        <td><center>%navstbdlaylinedistance</center></td>
+        <td><center>%navstbdlaylinetime</center></td>
+    <tr>
+    <tr>
+        <td>Port Tack</td>
+        <td><center>%navportlaylinedistance</center></td>
+        <td><center>%navportlaylinetime</center></td>
+        </center</td>
+    </tr>
+    <tr></tr>
+    <tr></tr>
+    <tr>
+        <th align="left">Leg</th>
+        <tH align="left">Mark</th>
+        <th align="left">Stbd</th>
+        <th align="left">Port</th>
+        <th align="left">Speed</th>
+    </tr>
+    %LEGDATA
+        
+    </table>
+    
+    <br>
+    <form name="toNextWaypoint" action="." method="post">
+       <input type="submit" id="toNextWaypoint"  value="toNextWaypoint" name="formName">  
+    </form>
+ </body>
+</html>
